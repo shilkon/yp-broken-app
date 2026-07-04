@@ -1,0 +1,15 @@
+running 6 tests
+test averages_only_positive ... FAILED
+test counts_non_zero_bytes ... ok
+test dedup_preserves_uniques ... ok
+test normalize_simple ... ok
+
+thread 'sums_even_numbers' (57699) panicked at src/lib.rs:11:29:
+unsafe precondition(s) violated: slice::get_unchecked requires that the index is within the slice
+
+This indicates a bug in the program. This Undefined Behavior check is optional, and cannot be relied on for safety.
+thread caused non-unwinding panic. aborting.
+error: test failed, to rerun pass `--test integration`
+
+Caused by:
+  process didn't exit successfully: `/home/shilkon/yandex/yp-broken-app/target/debug/deps/integration-7479f52eb9455ed1` (signal: 6, SIGABRT: process abort signal)

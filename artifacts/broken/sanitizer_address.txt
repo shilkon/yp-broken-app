@@ -1,0 +1,59 @@
+     Running unittests src/lib.rs (target/x86_64-unknown-linux-gnu/debug/deps/broken_app-20c66e04d2d1a531)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/demo.rs (target/x86_64-unknown-linux-gnu/debug/deps/demo-0f746f2583014830)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/integration.rs (target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3)
+
+running 1 test
+test counts_non_zero_bytes ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.00s
+
+
+=================================================================
+==79366==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 5 byte(s) in 1 object(s) allocated from:
+    #0 0x64573bf86584  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x338584) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #1 0x64573c23703b  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x5e903b) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #2 0x64573c2e0afe  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x692afe) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #3 0x64573c45d17c  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x80f17c) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #4 0x64573c45c8ba  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x80e8ba) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #5 0x64573c46115c  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x81315c) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #6 0x64573c45fc09  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x811c09) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #7 0x64573c45b32b  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x80d32b) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #8 0x64573bfb589e  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x36789e) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #9 0x64573bfb7db6  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x369db6) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #10 0x64573c134a1a  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x4e6a1a) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #11 0x64573bfca3e2  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x37c3e2) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #12 0x64573c0ec442  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x49e442) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #13 0x64573bfc7167  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x379167) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #14 0x64573bfd858a  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x38a58a) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #15 0x64573bfdda53  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x38fa53) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #16 0x64573bfce932  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x380932) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #17 0x64573bfcbe8a  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x37de8a) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #18 0x64573bfcc652  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x37e652) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #19 0x64573c12b0fd  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x4dd0fd) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #20 0x64573c0ec2de  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x49e2de) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #21 0x64573bfc6e7b  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x378e7b) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #22 0x64573bfd858a  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x38a58a) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #23 0x64573bfdd8c2  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x38f8c2) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #24 0x64573c0617a8  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x4137a8) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #25 0x64573c0713ae  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x4233ae) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #26 0x64573c1f0e0e  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x5a2e0e) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+    #27 0x64573bf83e96  (/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3+0x335e96) (BuildId: ed81a1d6c551a532b6c1fedb9bc578e92b0fa49f)
+
+SUMMARY: AddressSanitizer: 5 byte(s) leaked in 1 allocation(s).
+error: test failed, to rerun pass `--test integration`
+
+Caused by:
+  process didn't exit successfully: `/home/shilkon/yandex/yp-broken-app/target/x86_64-unknown-linux-gnu/debug/deps/integration-fa5e5235dbd109b3 counts_non_zero_bytes` (exit status: 1)
+note: test exited abnormally; to see the full output pass --no-capture to the harness.
