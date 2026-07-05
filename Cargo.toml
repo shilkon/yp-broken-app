@@ -4,10 +4,14 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+rand = "0.9"
 
 [dev-dependencies]
-criterion = "0.5"
+criterion = { version = "0.5", features = ["html_reports"] }
 
 [[bench]]
-name = "baseline"
+name = "criterion"
 harness = false
+
+[profile.release]
+debug = 1
