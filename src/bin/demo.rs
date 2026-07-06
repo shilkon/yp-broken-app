@@ -3,7 +3,7 @@ use broken_app::algo;
 use rand::Rng;
 
 fn main() {
-    let fib = algo::slow_fib(40);
+    let fib = algo::fast_fib(40);
     println!("fib(40): {}", fib);
 
     let mut rng = rand::rng();
@@ -11,6 +11,6 @@ fn main() {
         .take(15_000)
         .collect();
 
-    let uniq = algo::slow_dedup(&range_vec);
+    let uniq = algo::fast_dedup(&range_vec);
     println!("dedup size: {}", uniq.len());
 }

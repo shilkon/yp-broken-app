@@ -2,14 +2,7 @@ pub mod algo;
 pub mod concurrency;
 
 pub fn sum_even(values: &[i64]) -> i64 {
-    let mut acc = 0;
-    for idx in 0..values.len() {
-        let v = values.get(idx).unwrap();
-        if v % 2 == 0 {
-            acc += v;
-        }
-    }
-    acc
+    values.iter().copied().filter(|v| v % 2 == 0).sum()
 }
 
 pub fn leak_buffer(input: &[u8]) -> usize {
